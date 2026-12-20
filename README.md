@@ -6,7 +6,7 @@ With AI, building is becoming easy. Knowing what to build, and proving it works,
 
 **What I'm building right now**
 
-- :star: **Alderamin, AI Product Studio**: my product and AI studio, launching in 2027. I help companies build their products and automate their processes with AI, and leave their teams able to carry on without me: product building, interim CPO, and a Product Builder AI training course.
+- :star: **My AI product studio**, launching in 2027. I help companies build their products and automate their processes with AI, and leave their teams able to carry on without me: product building, interim CPO, and a Product Builder AI training course.
 - :speech_balloon: **Papote** (working name, private code): software for independent speech therapists in France, MVP online since December 2026 with demo data only. While a child waits months for a first assessment, the family fills in a pre-assessment (questionnaire, input from the school, a summary drafted by AI and reviewed by the therapist), and the child gets activities chosen by the therapist to make the wait useful. Because it handles health-related workflows, it is built from day one with role-based access checked twice (API and database row-level security), an append-only access log, and an AI that sorts and cites answers but never interprets them.
 
 **How I work**
